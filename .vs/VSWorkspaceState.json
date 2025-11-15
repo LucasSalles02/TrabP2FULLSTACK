@@ -1,0 +1,10 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\backend",
+    "\\backend\\SistemaEventos",
+    "\\backend\\SistemaEventos\\SistemaEventos.Api"
+  ],
+  "SelectedNode": "\\backend\\SistemaEventos\\SistemaEventos.Api\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}

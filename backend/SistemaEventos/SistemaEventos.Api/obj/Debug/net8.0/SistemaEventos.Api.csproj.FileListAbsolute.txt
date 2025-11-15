@@ -1,0 +1,107 @@
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\appsettings.json
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Api.staticwebassets.endpoints.json
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Api.exe
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Api.deps.json
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Api.runtimeconfig.json
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Api.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Api.pdb
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Dominio.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Repositorio.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Servicos.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Servicos.pdb
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Dominio.pdb
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Repositorio.pdb
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.csproj.AssemblyReference.cache
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.AssemblyInfoInputs.cache
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.AssemblyInfo.cs
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\scopedcss\bundle\SistemaEventos.Api.styles.css
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaE.EBD44182.Up2Date
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\refint\SistemaEventos.Api.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.pdb
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.genruntimeconfig.cache
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\ref\SistemaEventos.Api.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\appsettings.json
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Api.staticwebassets.endpoints.json
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Api.exe
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Api.deps.json
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Api.runtimeconfig.json
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Api.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Api.pdb
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Dominio.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Repositorio.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Servicos.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Servicos.pdb
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Dominio.pdb
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\bin\Debug\net8.0\SistemaEventos.Repositorio.pdb
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.csproj.AssemblyReference.cache
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.AssemblyInfoInputs.cache
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.AssemblyInfo.cs
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.csproj.CoreCompileInputs.cache
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.sourcelink.json
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\scopedcss\bundle\SistemaEventos.Api.styles.css
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaE.EBD44182.Up2Date
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\refint\SistemaEventos.Api.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.pdb
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\SistemaEventos.Api.genruntimeconfig.cache
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Api\obj\Debug\net8.0\ref\SistemaEventos.Api.dll

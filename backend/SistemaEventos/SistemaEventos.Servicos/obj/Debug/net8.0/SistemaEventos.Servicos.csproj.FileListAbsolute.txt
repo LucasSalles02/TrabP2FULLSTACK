@@ -1,0 +1,35 @@
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Servicos\bin\Debug\net8.0\SistemaEventos.Servicos.deps.json
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Servicos\bin\Debug\net8.0\SistemaEventos.Servicos.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Servicos\bin\Debug\net8.0\SistemaEventos.Servicos.pdb
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Servicos\bin\Debug\net8.0\SistemaEventos.Dominio.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Servicos\bin\Debug\net8.0\SistemaEventos.Repositorio.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Servicos\bin\Debug\net8.0\SistemaEventos.Dominio.pdb
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Servicos\bin\Debug\net8.0\SistemaEventos.Repositorio.pdb
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\SistemaEventos.Servicos.csproj.AssemblyReference.cache
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\SistemaEventos.Servicos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\SistemaEventos.Servicos.AssemblyInfoInputs.cache
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\SistemaEventos.Servicos.AssemblyInfo.cs
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\SistemaEventos.Servicos.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\SistemaE.4B2AC0A3.Up2Date
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\SistemaEventos.Servicos.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\refint\SistemaEventos.Servicos.dll
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\SistemaEventos.Servicos.pdb
+C:\Users\Usuario\Documents\Faculdade\eventos-sistema\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\ref\SistemaEventos.Servicos.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Servicos\bin\Debug\net8.0\SistemaEventos.Servicos.deps.json
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Servicos\bin\Debug\net8.0\SistemaEventos.Servicos.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Servicos\bin\Debug\net8.0\SistemaEventos.Servicos.pdb
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Servicos\bin\Debug\net8.0\SistemaEventos.Dominio.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Servicos\bin\Debug\net8.0\SistemaEventos.Repositorio.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Servicos\bin\Debug\net8.0\SistemaEventos.Dominio.pdb
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Servicos\bin\Debug\net8.0\SistemaEventos.Repositorio.pdb
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\SistemaEventos.Servicos.csproj.AssemblyReference.cache
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\SistemaEventos.Servicos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\SistemaEventos.Servicos.AssemblyInfoInputs.cache
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\SistemaEventos.Servicos.AssemblyInfo.cs
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\SistemaEventos.Servicos.csproj.CoreCompileInputs.cache
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\SistemaEventos.Servicos.sourcelink.json
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\SistemaE.4B2AC0A3.Up2Date
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\SistemaEventos.Servicos.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\refint\SistemaEventos.Servicos.dll
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\SistemaEventos.Servicos.pdb
+C:\Users\juanp\OneDrive\Área de Trabalho\CODE SPACE\TrabalhoFullStack\backend\SistemaEventos\SistemaEventos.Servicos\obj\Debug\net8.0\ref\SistemaEventos.Servicos.dll

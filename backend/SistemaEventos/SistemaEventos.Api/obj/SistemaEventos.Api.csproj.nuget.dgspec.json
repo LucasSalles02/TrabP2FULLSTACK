@@ -1,0 +1,302 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Api\\SistemaEventos.Api.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Api\\SistemaEventos.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Api\\SistemaEventos.Api.csproj",
+        "projectName": "SistemaEventos.Api",
+        "projectPath": "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Api\\SistemaEventos.Api.csproj",
+        "packagesPath": "C:\\Users\\juanp\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Api\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\juanp\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Servicos\\SistemaEventos.Servicos.csproj": {
+                "projectPath": "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Servicos\\SistemaEventos.Servicos.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Dominio\\SistemaEventos.Dominio.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Dominio\\SistemaEventos.Dominio.csproj",
+        "projectName": "SistemaEventos.Dominio",
+        "projectPath": "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Dominio\\SistemaEventos.Dominio.csproj",
+        "packagesPath": "C:\\Users\\juanp\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Dominio\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\juanp\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Repositorio\\SistemaEventos.Repositorio.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Repositorio\\SistemaEventos.Repositorio.csproj",
+        "projectName": "SistemaEventos.Repositorio",
+        "projectPath": "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Repositorio\\SistemaEventos.Repositorio.csproj",
+        "packagesPath": "C:\\Users\\juanp\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Repositorio\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\juanp\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Dominio\\SistemaEventos.Dominio.csproj": {
+                "projectPath": "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Dominio\\SistemaEventos.Dominio.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.InMemory": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Servicos\\SistemaEventos.Servicos.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Servicos\\SistemaEventos.Servicos.csproj",
+        "projectName": "SistemaEventos.Servicos",
+        "projectPath": "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Servicos\\SistemaEventos.Servicos.csproj",
+        "packagesPath": "C:\\Users\\juanp\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Servicos\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\juanp\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Dominio\\SistemaEventos.Dominio.csproj": {
+                "projectPath": "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Dominio\\SistemaEventos.Dominio.csproj"
+              },
+              "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Repositorio\\SistemaEventos.Repositorio.csproj": {
+                "projectPath": "C:\\Users\\juanp\\OneDrive\\Área de Trabalho\\CODE SPACE\\TrabalhoFullStack\\backend\\SistemaEventos\\SistemaEventos.Repositorio\\SistemaEventos.Repositorio.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
